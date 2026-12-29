@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Manoj's portfolio — Electronics and Communication student and aspiring web developer.">
+<title>Manoj | Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--text:#edf2ff;--muted:#a8b3ca;--accent:#72e0c0;--line:#26324b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1c3150 0,transparent 36%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0b1020dd;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.25rem;font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}
+nav ul{display:flex;gap:25px;list-style:none;padding:0;margin:0;color:var(--muted);font-size:.93rem}nav a:hover{color:var(--accent)}
+.hero{min-height:570px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:40px;padding:78px 0}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(3.2rem,8vw,6rem);line-height:.98;letter-spacing:-.06em;margin:18px 0}h1 span{color:var(--accent)}
+.lead{max-width:620px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;padding:12px 19px;border-radius:9px;font-weight:700;border:1px solid var(--line)}.primary{background:var(--accent);color:#07131a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+.profile-card{border:1px solid #31415e;background:linear-gradient(145deg,#1a2942,#10182a);border-radius:24px;padding:30px;box-shadow:0 24px 80px #0005}.avatar{width:112px;height:112px;border-radius:28px;background:linear-gradient(135deg,#72e0c0,#5e83d8);display:grid;place-items:center;color:#09121b;font-size:2.8rem;font-weight:900;margin-bottom:22px}.profile-card h2{margin:0 0 4px}.profile-card p{margin:0;color:var(--muted)}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{font-size:.8rem;border:1px solid #3a4a66;border-radius:30px;padding:6px 10px;color:#cbd6e9}
+section{padding:76px 0;border-top:1px solid var(--line)}.section-kicker{color:var(--accent);font-size:.76rem;text-transform:uppercase;letter-spacing:.15em;font-weight:800}h2.section-title{font-size:clamp(2rem,4vw,3rem);margin:8px 0 30px;letter-spacing:-.04em}
+.about{max-width:760px;color:var(--muted);font-size:1.08rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(160deg,#151f35,#101729);border:1px solid var(--line);border-radius:17px;padding:23px;min-height:190px}.card .num{color:var(--accent);font-size:.82rem;font-weight:800}.card h3{margin:12px 0 8px;font-size:1.18rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.skills{display:flex;gap:12px;flex-wrap:wrap}.skill{padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:#121a2e;color:#dce5f5}
+.certificate{border:1px dashed #52627d;border-radius:16px;padding:26px;color:var(--muted);max-width:760px}.certificate strong{color:var(--text)}
+.contact-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.contact-row p{color:var(--muted);max-width:570px}
+footer{padding:28px 0;color:#8492ad;font-size:.85rem;border-top:1px solid var(--line)}
+@media(max-width:760px){nav ul{gap:12px;font-size:.8rem}.hero{grid-template-columns:1fr;padding:58px 0}.profile-card{max-width:420px}.grid{grid-template-columns:1fr}section{padding:58px 0}}
+@media(max-width:480px){nav{height:auto;min-height:68px;align-items:flex-start;padding:17px 0;gap:14px;flex-direction:column}nav ul{flex-wrap:wrap}.hero{min-height:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">MANOJ<span>.</span></a><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="home" style="border:0">
+<div><div class="eyebrow">Student · Electronics & Communication</div><h1>Hello, I'm<br><span>Manoj.</span></h1><p class="lead">An Electronics and Communication student with an interest in web development, practical technology projects, and solving real-world problems.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn" href="https://www.linkedin.com/in/manoj-g-4a1613439" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+<aside class="profile-card"><div class="avatar">M</div><h2>Manoj</h2><p>Student · Aspiring Web Developer</p><div class="tags"><span class="tag">Problem solving</span><span class="tag">Web development</span><span class="tag">Electronics</span></div></aside>
+</section>
+<section id="about"><div class="section-kicker">A little about me</div><h2 class="section-title">Curious by nature. Practical by design.</h2><p class="about">I am an Electronics and Communication student interested in building useful solutions that bring hardware and software together. I enjoy learning new technologies, developing projects, and approaching challenges with a problem-solving mindset.</p></section>
+<section id="projects"><div class="section-kicker">Selected work</div><h2 class="section-title">Projects</h2><div class="grid">
+<article class="card"><div class="num">01 / SENSOR SYSTEM</div><h3>Gas Leakage Detection</h3><p>A safety-focused project concept designed to detect gas leakage and help provide an early warning.</p></article>
+<article class="card"><div class="num">02 / AUTOMATION</div><h3>Automatic Plant Watering System</h3><p>An automated watering project designed to monitor soil conditions and support timely plant watering.</p></article>
+<article class="card"><div class="num">03 / WATER QUALITY</div><h3>Water Turbidity Sensor</h3><p>A sensor-based project to measure water cloudiness and support basic water-quality monitoring.</p></article>
+</div></section>
+<section id="skills"><div class="section-kicker">What I bring</div><h2 class="section-title">Skills & interests</h2><div class="skills"><span class="skill">Problem solving</span><span class="skill">Web development</span><span class="skill">Electronics</span><span class="skill">Sensor-based projects</span><span class="skill">Automation</span><span class="skill">Continuous learning</span></div></section>
+<section id="certificates"><div class="section-kicker">Learning journey</div><h2 class="section-title">Certificates</h2><div class="grid">
+<article class="card"><div class="num">01 / IoT</div><h3>Introduction to IoT</h3><p>Certificate dated 10 November 2026.</p><p style="margin-top:16px"><a class="btn primary" href="certificates/introduction-to-iot.pdf" target="_blank" rel="noopener">View certificate ↗</a></p></article>
+<article class="card"><div class="num">02 / HACKATHON</div><h3>FUSION 2026 – 24-Hours Hardware Hackathon</h3><p>Participation certificate · Theme 5: Environment, Water and Waste · KPR Institute of Engineering and Technology · 04–05 December 2026.</p><p style="margin-top:16px"><a class="btn primary" href="certificates/fusion-2026-hardware-hackathon.pdf" target="_blank" rel="noopener">View certificate ↗</a></p></article>
+<article class="card"><div class="num">03 / MATLAB</div><h3>MATLAB Onramp</h3><p>MathWorks progress report showing 100% completion, as of 2 October 2026.</p><p style="margin-top:16px"><a class="btn primary" href="certificates/matlab-onramp-progress-report.pdf" target="_blank" rel="noopener">View report ↗</a></p></article>
+<article class="card"><div class="num">04 / SIMULINK</div><h3>Simulink Onramp</h3><p>MathWorks course completion certificate · 100% complete · 20 December 2026.</p><p style="margin-top:16px"><a class="btn primary" href="certificates/simulink-onramp-certificate.pdf" target="_blank" rel="noopener">View certificate ↗</a></p></article>
+<article class="card"><div class="num">05 / GOOGLE FOR EDUCATION</div><h3>Gemini Certified Student – K12</h3><p>Google for Education · Issued 11 September 2026 · Valid through 11 September 2029.</p><p style="margin-top:16px"><a class="btn primary" href="certificates/gemini-certified-student.pdf" target="_blank" rel="noopener">View certificate ↗</a></p></article>
+</div></section>
+<section id="contact"><div class="section-kicker">Let's connect</div><div class="contact-row"><div><h2 class="section-title" style="margin-bottom:8px">Have an idea or opportunity?</h2><p>I'd be happy to connect, learn, and explore opportunities to build something useful.</p></div><a class="btn primary" href="https://www.linkedin.com/in/manoj-g-4a1613439" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div></section>
+</div>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Manoj. Built with curiosity and a problem-solving mindset.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
